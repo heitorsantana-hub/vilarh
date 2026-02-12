@@ -1,0 +1,48 @@
+<div class="w-full max-w-md">
+        <!-- Card de Login -->
+        <div class="bg-white rounded-2xl shadow-xl shadow-slate-200/50 border border-slate-100 p-8 md:p-10">
+            
+            <!-- Logo VILARH -->
+            <div class="text-center mb-10">
+                <div class="flex justify-center mb-4">
+                    <!-- Substitua o src abaixo pelo caminho real da sua imagem quando subir para o servidor -->
+                    <img src="/public/564578482_18143116270441921_7012925262142250207_n.jpg" alt="Logo VILARH" class="h-20 w-auto object-contain" onerror="this.onerror=null; this.src='https://placehold.co/200x80?text=VILARH';">
+                </div>
+                <p class="text-xs slogan-font font-medium uppercase tracking-wider">Onde a psicologia dá sentido às relações.</p>
+            </div>
+
+            <!-- Formulário -->
+            <form id="loginForm" method="POST" action="/login/post">
+                <div>
+                    <label for="email" class="block text-sm font-medium text-slate-600 mb-1.5 ml-1">E-mail Corporativo</label>
+                    <input type="text" id="email" name="email" required
+                        class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus-ring-vilarh transition-all placeholder:text-slate-300"
+                        placeholder="nome@empresa.com.br">
+                </div>
+
+                <div>
+                    <div class="flex justify-between mb-1.5 ml-1">
+                        <label for="password" class="block text-sm font-medium text-slate-600">Senha</label>
+                    </div>
+                    <input type="password" id="password" name="password" required
+                        class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus-ring-vilarh transition-all placeholder:text-slate-300"
+                        placeholder="••••••••">
+                </div>
+
+                <div class="flex items-center ml-1">
+                    <input type="checkbox" id="remember" class="w-4 h-4 text-vilarh-cyan border-slate-300 rounded focus:ring-vilarh-cyan">
+                    <label for="remember" class="ml-2 text-sm text-slate-500">Mantenha-me conectado</label>
+                </div>
+
+                <button type="submit" 
+                    class="w-full btn-vilarh text-white font-semibold py-3.5 rounded-xl shadow-lg shadow-blue-900/10 active:scale-[0.98]">
+                    Entrar no Sistema
+                </button>
+            </form>
+
+
+        </div>
+
+        <!-- Mensagem de Feedback -->
+        <div id="feedback" class="hidden mt-4 p-4 rounded-xl text-center text-sm font-medium border"></div>
+    </div>

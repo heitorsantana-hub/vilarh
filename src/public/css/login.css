@@ -1,0 +1,28 @@
+body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Cores extraídas da Logo VILARH */
+        :root {
+            --vilarh-cyan: #00bae2;
+            --vilarh-dark-blue: #4b68b1;
+        }
+        .text-vilarh-cyan { color: var(--vilarh-cyan); }
+        .bg-vilarh-cyan { background-color: var(--vilarh-cyan); }
+        .btn-vilarh {
+            background-color: var(--vilarh-dark-blue);
+            transition: all 0.3s ease;
+        }
+        .btn-vilarh:hover {
+            background-color: #3a5291;
+            transform: translateY(-1px);
+        }
+        .focus-ring-vilarh:focus {
+            border-color: var(--vilarh-cyan);
+            box-shadow: 0 0 0 3px rgba(0, 186, 226, 0.1);
+        }
+        /* Estilo para o Slogan (simulando a fonte cursiva da logo) */
+        .slogan-font {
+            font-style: italic;
+            color: var(--vilarh-dark-blue);
+            opacity: 0.8;
+        }
