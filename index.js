@@ -51,14 +51,18 @@ app.post("/login/post", async (req, res) => {
         message: "Erro ao acessar o Login",
       });
     }
-
     const result = await SessionLogin.fazerLogin(email, password);
 
     if (result.sucesso) {
-      // Sucesso: Retorna 200 (OK) e os dados (Token, Role)
-      return res.status(200).render("admin", {
-        layout: "dashboard",
-      });
+      if (result.role === "ADMIN") {
+        return res.status(200).render("admin", {
+          layout: "dashboard",
+        });
+      } else {
+        return res.status(200).render("users", {
+          layout: "dashboard",
+        });
+      }
     } else {
       // Falha: Retorna 401 (Não Autorizado) e a mensagem de erro
       return res.status(401).json(result);
